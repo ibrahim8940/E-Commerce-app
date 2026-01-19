@@ -17,10 +17,9 @@ const Navbar = () => {
   const { cartItem } = useCart();
 
   const linkClass = ({ isActive }) =>
-    `px-4 py-2 rounded-lg transition font-medium ${
-      isActive
-        ? "text-blue-600 bg-blue-50"
-        : "text-gray-700 hover:text-blue-600 hover:bg-gray-100"
+    `px-4 py-2 rounded-lg transition font-medium ${isActive
+      ? "text-blue-600 bg-blue-50"
+      : "text-gray-700 hover:text-blue-600 hover:bg-gray-100"
     }`;
 
   return (
@@ -29,7 +28,7 @@ const Navbar = () => {
         {/* Logo + Location */}
         <div className="flex gap-5 items-center">
           <NavLink to="/" className="text-2xl font-bold">
-            <span className="text-red-600">Z</span>aptro
+            <span className="text-red-600">O</span>nline shopping
           </NavLink>
 
           <div className="flex items-center gap-1 text-gray-700 cursor-pointer">
