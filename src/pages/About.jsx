@@ -30,7 +30,7 @@ const About = () => {
       <section className="bg-linear-to-r from-[#0f0c29] via-[#302b63] to-[#24243e] text-white py-20">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h1 className="text-4xl lg:text-5xl font-bold mb-4">
-            About <span className="text-red-500">Zaptro</span>
+            About <span className="text-red-500">Online Shop</span>
           </h1>
           <p className="max-w-2xl mx-auto text-gray-300">
             Your trusted destination for premium electronics, unbeatable prices,

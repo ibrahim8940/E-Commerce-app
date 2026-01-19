@@ -11,7 +11,7 @@ export const Footer = () => {
           <div>
             <h2 className="text-2xl font-bold text-white mb-4">Zaptro</h2>
             <p className="text-gray-400">
-              Zaptro brings you the latest electronics and gadgets with amazing
+              Online Shop brings you the latest electronics and gadgets with amazing
               prices. Stay connected with us!
             </p>
           </div>
@@ -77,7 +77,7 @@ export const Footer = () => {
 
         {/* Bottom section: copyright */}
         <div className="mt-12 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
-          &copy; {new Date().getFullYear()} Zaptro. All rights reserved.
+          &copy; {new Date().getFullYear()} Online Shop. All rights reserved.
         </div>
       </div>
     </footer>
